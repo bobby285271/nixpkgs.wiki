@@ -1,12 +1,5 @@
 Last update: https://github.com/bobby285271/what-changed/actions/runs/2685592016
 
-[what-changed](https://github.com/bobby285271/what-changed)/003-cinnamon.md
-@[github-actions](https://github.com/apps/github-actions)
-github-actions [003-cinnamon: automatic updates](https://github.com/bobby285271/what-changed/commit/8c0956f6894463c931ae2d18fdf1627e1324c21e)
-Latest commit [8c0956f](https://github.com/bobby285271/what-changed/commit/8c0956f6894463c931ae2d18fdf1627e1324c21e) 14 minutes ago
-History
-1 contributor
-817 lines (708 sloc) 109 KB
 # What-changed (Cinnamon)
 
 List of non-translation Cinnamon changes which are *probably* not shipped by NixOS yet.
